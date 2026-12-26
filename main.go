@@ -82,6 +82,12 @@ var checklists = []checklist{
 		Accent: "#1565c0", AccentBg: "#e8f0fb", AccentText: "#0d4a94",
 		AccentDark: "#4a90e2", AccentBgDark: "#0f1e2e", AccentTextDark: "#7ab0f0",
 	},
+	{
+		Slug: "crystal", Title: "Crystal Mountain trip", Subtitle: "Snowboarding — December 27 – 30 — 2 adults, 2 kids",
+		Flag:   "🏂",
+		Accent: "#6d4bc4", AccentBg: "#f1edfb", AccentText: "#5534a5",
+		AccentDark: "#9a7be8", AccentBgDark: "#1f1830", AccentTextDark: "#b8a0f2",
+	},
 }
 
 type homePage struct {
